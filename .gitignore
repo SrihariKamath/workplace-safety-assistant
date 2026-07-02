@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/.venv/
+
+# Node / Vite
+frontend/node_modules/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Keep frontend/dist because Databricks Apps serves the built React app from there
+# Do NOT ignore frontend/dist/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.local.backup
+backend/.env
+
+# OS / editor
+.DS_Store
+.vscode/
